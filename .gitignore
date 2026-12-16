@@ -1,0 +1,8 @@
+*.pem
+*.key
+*.log
+.env
+context.xml
+*.class
+logs/
+temp/
